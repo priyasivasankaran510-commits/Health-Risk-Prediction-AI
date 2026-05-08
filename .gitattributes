@@ -1,2 +1,26 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Python bytecode (temporary execution files)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (never upload your local environment)
+venv/
+env/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Model binaries (Optional: only if they are very large)
+# *.pkl
+# *.joblib
+
+# Local configuration
+.vscode/
+.idea/
